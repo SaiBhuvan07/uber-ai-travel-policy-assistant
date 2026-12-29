@@ -1,0 +1,4 @@
+Airport Policy
+Airport trips are allowed for approved business travel.
+Airport trips follow the employee's country-specific standard ride limit.
+Late-night airport trips between 22:00 and 06:00 are allowed for approved business travel and require a business justification.

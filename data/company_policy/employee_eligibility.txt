@@ -1,0 +1,4 @@
+Employee Eligibility Policy
+Employees must have Eligible status in the employee register to use business travel benefits.
+Full-Time employees marked Eligible may request business rides.
+Contractors and employees marked Ineligible may not use business travel benefits.

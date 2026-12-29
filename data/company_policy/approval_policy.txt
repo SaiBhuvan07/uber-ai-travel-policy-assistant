@@ -1,0 +1,4 @@
+Approval Policy
+Trips above the applicable country limit require additional manager approval.
+An eligible employee's approved business trip within the country limit meets the standard amount rule.
+Ineligible employees cannot claim standard business travel reimbursement.

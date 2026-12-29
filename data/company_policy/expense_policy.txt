@@ -1,0 +1,4 @@
+Expense Policy
+Submit the employee ID, trip date, trip purpose, amount, currency and receipt for reimbursement.
+Standard reimbursable amount is the smaller of the trip amount and the applicable country limit.
+Any amount above the limit requires review and is not automatically reimbursed.

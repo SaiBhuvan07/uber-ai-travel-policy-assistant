@@ -1,0 +1,5 @@
+India Travel Policy
+Country: India
+Currency: INR
+Standard individual business ride limit: INR 2,000 per trip.
+Business rides must be for approved work purposes. Trips above INR 2,000 require additional approval.

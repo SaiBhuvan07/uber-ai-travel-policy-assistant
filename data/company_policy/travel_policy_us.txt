@@ -1,0 +1,5 @@
+US Travel Policy
+Country: US
+Currency: USD
+Standard individual business ride limit: USD 75 per trip.
+Business rides must be for approved work purposes. Trips above USD 75 require additional approval.

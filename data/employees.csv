@@ -1,0 +1,5 @@
+employee_id,country,employee_type,department,eligibility_status
+EMP001,India,Full-Time,Analytics,Eligible
+EMP002,India,Contractor,Operations,Ineligible
+EMP003,US,Full-Time,Finance,Eligible
+EMP004,US,Full-Time,Marketing,Eligible
