@@ -3,4 +3,4 @@
 __pycache__/
 *.pyc
 .vector_store/
-.ipynb_checkpoints/
+.ipynb_checkpoints/data/travel_assistant.db
