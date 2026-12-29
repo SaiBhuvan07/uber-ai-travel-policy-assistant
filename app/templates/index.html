@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Travel Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <header class="header">
+            <div>
+                <h1>AI Travel Assistant</h1>
+                <p>Company Travel & Policy Support</p>
+            </div>
+
+            <button id="clearBtn" class="clear-btn">
+                Clear Chat
+            </button>
+        </header>
+
+        <main class="chat-container">
+
+            <div id="chatMessages" class="chat-messages">
+
+                <div class="message assistant-message">
+                    <div class="message-label">Assistant</div>
+
+                    Hello! I am your AI Travel and Policy Assistant.
+
+                    I can help you with:
+                    <ul>
+                        <li>Employee travel eligibility</li>
+                        <li>Travel policy questions</li>
+                        <li>Trip validation</li>
+                        <li>Reimbursement calculations</li>
+                        <li>Airport travel rules</li>
+                    </ul>
+
+                    How can I help you today?
+                </div>
+
+            </div>
+
+            <div class="input-container">
+
+                <input
+                    type="text"
+                    id="questionInput"
+                    placeholder="Ask something about travel policies..."
+                    autocomplete="off"
+                >
+
+                <button id="sendBtn">
+                    Send
+                </button>
+
+            </div>
+
+            <div id="loading" class="loading hidden">
+                Assistant is thinking...
+            </div>
+
+        </main>
+
+        <footer>
+            AI Travel and Policy Assistant | Powered by RAG and LangGraph
+        </footer>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+</body>
+</html>
