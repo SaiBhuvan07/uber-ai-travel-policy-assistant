@@ -1,0 +1,72 @@
+[
+    {
+        "chunk_id": "airport_policy.txt_chunk_1",
+        "content": "Airport Policy\nAirport trips are allowed for approved business travel.\nAirport trips follow the employee's country-specific standard ride limit.\nLate-night airport trips between 22:00 and 06:00 are allowed for approved business travel and require a business justification.",
+        "metadata": {
+            "source": "airport_policy.txt",
+            "policy_type": "airport",
+            "country": "Not specified",
+            "chunk_number": 1
+        }
+    },
+    {
+        "chunk_id": "approval_policy.txt_chunk_1",
+        "content": "Approval Policy\nTrips above the applicable country limit require additional manager approval.\nAn eligible employee's approved business trip within the country limit meets the standard amount rule.\nIneligible employees cannot claim standard business travel reimbursement.",
+        "metadata": {
+            "source": "approval_policy.txt",
+            "policy_type": "approval",
+            "country": "Not specified",
+            "chunk_number": 1
+        }
+    },
+    {
+        "chunk_id": "cancellation_policy.txt_chunk_1",
+        "content": "Cancellation Policy\nCancel unnecessary business rides as soon as possible.\nCancellation charges require a receipt and a business justification and are subject to approval.",
+        "metadata": {
+            "source": "cancellation_policy.txt",
+            "policy_type": "cancellation",
+            "country": "Not specified",
+            "chunk_number": 1
+        }
+    },
+    {
+        "chunk_id": "employee_eligibility.txt_chunk_1",
+        "content": "Employee Eligibility Policy\nEmployees must have Eligible status in the employee register to use business travel benefits.\nFull-Time employees marked Eligible may request business rides.\nContractors and employees marked Ineligible may not use business travel benefits.",
+        "metadata": {
+            "source": "employee_eligibility.txt",
+            "policy_type": "eligibility",
+            "country": "Not specified",
+            "chunk_number": 1
+        }
+    },
+    {
+        "chunk_id": "expense_policy.txt_chunk_1",
+        "content": "Expense Policy\nSubmit the employee ID, trip date, trip purpose, amount, currency and receipt for reimbursement.\nStandard reimbursable amount is the smaller of the trip amount and the applicable country limit.\nAny amount above the limit requires review and is not automatically reimbursed.",
+        "metadata": {
+            "source": "expense_policy.txt",
+            "policy_type": "expense",
+            "country": "Not specified",
+            "chunk_number": 1
+        }
+    },
+    {
+        "chunk_id": "travel_policy_india.txt_chunk_1",
+        "content": "India Travel Policy\nCountry: India\nCurrency: INR\nStandard individual business ride limit: INR 2,000 per trip.\nBusiness rides must be for approved work purposes. Trips above INR 2,000 require additional approval.",
+        "metadata": {
+            "source": "travel_policy_india.txt",
+            "policy_type": "travel",
+            "country": "India",
+            "chunk_number": 1
+        }
+    },
+    {
+        "chunk_id": "travel_policy_us.txt_chunk_1",
+        "content": "US Travel Policy\nCountry: US\nCurrency: USD\nStandard individual business ride limit: USD 75 per trip.\nBusiness rides must be for approved work purposes. Trips above USD 75 require additional approval.",
+        "metadata": {
+            "source": "travel_policy_us.txt",
+            "policy_type": "travel",
+            "country": "USA",
+            "chunk_number": 1
+        }
+    }
+]
