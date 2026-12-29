@@ -2,6 +2,7 @@ import json
 import re
 import ollama
 
+from src.memory import ConversationMemory
 from typing import TypedDict, Optional
 from langgraph.graph import StateGraph, END
 
@@ -27,6 +28,7 @@ class TravelPolicyAgent:
     def __init__(self):
         self.rag = TravelPolicyRAG()
         self.graph = self.build_graph()
+        self.memory = ConversationMemory()
 
     def classify_question(self, question):
         """Use the LLM to identify the required action."""
@@ -269,12 +271,40 @@ class TravelPolicyAgent:
 
         return workflow.compile()
 
-    def ask(self, question):
+    def ask(self, question, session_id="default"):
+
+        history = self.memory.get_history(session_id)
+
+        context = ""
+
+        if history:
+            context = "\nPrevious conversation:\n"
+
+            for item in history:
+                context += (
+                    f"{item['role']}: {item['message']}\n"
+                )
+
+        contextual_question = (
+            context +
+            f"\nCurrent question: {question}"
+        )
+
         result = self.graph.invoke({
-            "question": question
+            "question": contextual_question
         })
 
-        return result.get("answer", "No response generated.")
+        answer = result.get("answer", "No response generated.")
+
+        self.memory.save_message(
+            session_id, "user", question
+        )
+
+        self.memory.save_message(
+            session_id, "assistant", answer
+        )
+
+        return answer
 
 
 if __name__ == "__main__":
